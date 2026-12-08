@@ -100,7 +100,7 @@
           <a href="contacto.html" class="hidden md:inline-flex items-center px-5 py-2 text-sm font-medium bg-gray-900 text-white hover:bg-gray-700 transition-colors duration-200">
             Consulta Gratuita
           </a>
-          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú">
+          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú" type="button" aria-expanded="false" aria-controls="mobile-menu">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -136,6 +136,18 @@
   <section class="py-24 bg-white">
     <div class="max-w-7xl mx-auto px-6">
 
+      <nav class="flex flex-wrap gap-2 mb-5" aria-label="Ir a un área de práctica">
+        <a href="#civil" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Derecho Civil</a>
+        <a href="#comercial" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Derecho Comercial</a>
+        <a href="#ninez" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Niñez y Adolescencia</a>
+        <a href="#penal" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Derecho Penal</a>
+        <a href="#sucesiones" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Sucesiones</a>
+        <a href="#laboral" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Derecho Laboral</a>
+        <a href="#administrativo" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Derecho Administrativo</a>
+        <a href="#mediacion" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Mediación y Arbitraje</a>
+        <a href="#integrales" class="inline-flex min-h-11 items-center border border-gray-300 px-4 py-2 text-sm text-gray-900 hover:border-gray-900">Servicios Integrales</a>
+      </nav>
+
       <!-- Derecho Civil -->
       <article id="civil" class="grid grid-cols-1 lg:grid-cols-3 gap-0 border-b border-gray-100 py-16 scroll-mt-20">
         <div class="lg:col-span-1 mb-6 lg:mb-0">
@@ -164,6 +176,10 @@
               Derechos reales e inmobiliarios
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=civil#solicitar-entrevista" aria-label="Solicitar consulta sobre Derecho Civil">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Derecho%20Civil." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Derecho Civil">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -195,6 +211,10 @@
               Litigios comerciales y societarios
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=comercial#solicitar-entrevista" aria-label="Solicitar consulta sobre Derecho Comercial">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Derecho%20Comercial." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Derecho Comercial">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -226,6 +246,10 @@
               Protección contra vulneración de derechos
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=ninez#solicitar-entrevista" aria-label="Solicitar consulta sobre Niñez y Adolescencia">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Ni%C3%B1ez%20y%20Adolescencia." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Niñez y Adolescencia">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -257,6 +281,10 @@
               Medidas alternativas y salidas procesales
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=penal#solicitar-entrevista" aria-label="Solicitar consulta sobre Derecho Penal">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Derecho%20Penal." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Derecho Penal">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -288,6 +316,10 @@
               Litigios sucesorios entre herederos
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=sucesiones#solicitar-entrevista" aria-label="Solicitar consulta sobre Sucesiones">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Sucesiones." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Sucesiones">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -319,6 +351,10 @@
               Litigios ante el fuero laboral
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=laboral#solicitar-entrevista" aria-label="Solicitar consulta sobre Derecho Laboral">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Derecho%20Laboral." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Derecho Laboral">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -350,6 +386,10 @@
               Acceso a la información pública
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=administrativo#solicitar-entrevista" aria-label="Solicitar consulta sobre Derecho Administrativo">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Derecho%20Administrativo." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Derecho Administrativo">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -381,6 +421,10 @@
               Ejecución de laudos arbitrales
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=mediacion#solicitar-entrevista" aria-label="Solicitar consulta sobre Mediación y Arbitraje">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Mediaci%C3%B3n%20y%20Arbitraje." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Mediación y Arbitraje">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -412,6 +456,10 @@
               Estrategia legal a medida
             </li>
           </ul>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-7">
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="contacto.html?area=integrales#solicitar-entrevista" aria-label="Solicitar consulta sobre Servicios Integrales">Solicitar consulta</a>
+            <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-sm text-gray-900" href="https://wa.me/595971872841?text=Hola%2C%20quisiera%20solicitar%20una%20consulta%20sobre%20Servicios%20Integrales." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp sobre Servicios Integrales">WhatsApp</a>
+          </div>
         </div>
       </article>
 
@@ -484,12 +532,6 @@
     <span class="text-sm font-medium">WhatsApp</span>
   </a>
 
-  <script>
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const navbar = document.getElementById('navbar');
-    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    window.addEventListener('scroll', () => navbar.classList.toggle('shadow-sm', window.scrollY > 50));
-  </script>
+  <script src="script.js" defer></script>
 </body>
 </html>

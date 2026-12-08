@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cáceres Álvarez Abogados | Estudio Jurídico en Lambaré, Paraguay</title>
-  <meta name="description" content="Cáceres Álvarez Abogados: representación legal estratégica y ética en Lambaré, Paraguay. Especializados en derecho civil, comercial, penal, laboral, sucesiones, niñez y adolescencia, derecho administrativo y mediación.">
+  <meta name="description" content="Estudio jurídico en Lambaré, Paraguay. Conozca las áreas de derecho civil, comercial, penal y laboral de Cáceres Álvarez Abogados y solicite una consulta.">
   <meta name="keywords" content="abogados Paraguay, estudio jurídico Lambaré, derecho civil Paraguay, abogado comercial Asunción, defensa penal Paraguay, sucesiones Paraguay, mediación arbitraje Paraguay, asesoría legal Paraguay">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Cáceres Álvarez Abogados">
@@ -130,7 +130,7 @@
           <a href="contacto.html" class="hidden md:inline-flex items-center px-5 py-2 text-sm font-medium bg-gray-900 text-white hover:bg-gray-700 transition-colors duration-200">
             Consulta Gratuita
           </a>
-          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú">
+          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú" type="button" aria-expanded="false" aria-controls="mobile-menu">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -160,8 +160,7 @@
         <p class="text-xs text-gold font-sans uppercase mb-8 tracking-widest" style="letter-spacing:0.3em;">Lambaré, Paraguay</p>
 
         <h1 class="font-serif text-5xl md:text-7xl lg:text-[5.5rem] font-bold text-white leading-[1.05] mb-8">
-          Justicia con<br>
-          <em class="not-italic text-gold">Distinción</em>
+          Abogados en <span class="text-gold">Lambaré</span>
         </h1>
 
         <p class="text-lg md:text-xl text-gray-400 font-light leading-relaxed mb-12 max-w-2xl">
@@ -391,16 +390,6 @@
     <span class="text-sm font-medium">WhatsApp</span>
   </a>
 
-  <script>
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const navbar = document.getElementById('navbar');
-
-    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('shadow-sm', window.scrollY > 50);
-    });
-  </script>
+  <script src="script.js" defer></script>
 </body>
 </html>

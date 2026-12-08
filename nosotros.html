@@ -86,7 +86,7 @@
           <a href="contacto.html" class="hidden md:inline-flex items-center px-5 py-2 text-sm font-medium bg-gray-900 text-white hover:bg-gray-700 transition-colors duration-200">
             Consulta Gratuita
           </a>
-          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú">
+          <button id="menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú" type="button" aria-expanded="false" aria-controls="mobile-menu">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -328,12 +328,6 @@
     <span class="text-sm font-medium">WhatsApp</span>
   </a>
 
-  <script>
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const navbar = document.getElementById('navbar');
-    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    window.addEventListener('scroll', () => navbar.classList.toggle('shadow-sm', window.scrollY > 50));
-  </script>
+  <script src="script.js" defer></script>
 </body>
 </html>
